@@ -1,0 +1,28 @@
+services:
+  - type: web
+    name: absensi-sekolah-qr
+    runtime: docker
+    plan: free
+    envVars:
+      - key: APP_NAME
+        value: "Absensi Sekolah QR Code"
+      - key: APP_ENV
+        value: production
+      - key: APP_DEBUG
+        value: "false"
+      - key: APP_KEY
+        generateValue: true
+      - key: APP_TIMEZONE
+        value: Asia/Jakarta
+      - key: APP_LOCALE
+        value: id
+      - key: DB_CONNECTION
+        value: mysql
+      - key: SESSION_DRIVER
+        value: database
+      - key: CACHE_STORE
+        value: database
+      - key: QUEUE_CONNECTION
+        value: database
+      - key: FILESYSTEM_DISK
+        value: public

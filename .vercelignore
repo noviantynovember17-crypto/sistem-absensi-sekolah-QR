@@ -1,0 +1,10 @@
+/vendor
+/node_modules
+/.env
+/backup-*
+/backup_*
+/audit-*
+/hasil-perbaikan-*
+/laporan-proyek-*
+/storage/*.key
+/storage/logs/*
